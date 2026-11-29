@@ -2,7 +2,7 @@
 
 > Hackathons, incubator / accelerator intakes and equity-free startup grants, Australia first, plus major global programs. Updated every Monday. Every listing links to its official source; confirm details there before applying.
 
-Last updated: 2026-11-27
+Last updated: 2026-11-30
 
 ## Sections
 - [Startup grants](https://grantsandhacks.com/grants/): amount, eligibility, deadline, official source
@@ -29,9 +29,7 @@ Last updated: 2026-11-27
 - [Shanghai Magnolia Talent Plan · Pujiang Project](https://grantsandhacks.com/grants/shanghai-magnolia-talent-plan-pujiang-project/): RMB 300K per person, RMB 500K per team (no equity)
 
 ## Current hackathons
-- [Fargone Hack Night](https://grantsandhacks.com/hackathons/fargone-hack-night/): Melbourne, 28 November 2026
-- [Cyber in Motion Student CTF](https://grantsandhacks.com/hackathons/cyber-in-motion-student-ctf/): Brisbane, 28 November 2026
-- [AI Engineer Sydney Hackathon 2026](https://grantsandhacks.com/hackathons/ai-engineer-sydney-hackathon-2026/): Sydney, 4 December 2026
+- [AI Engineer Sydney Hackathon 2026](https://grantsandhacks.com/hackathons/ai-engineer-sydney-hackathon-2026/): Sydney (UTS Startups) or Melbourne (Stone & Chalk), pick one when you RSVP, 4 December 2026
 - [MAUI Hack Day (Sydney)](https://grantsandhacks.com/hackathons/maui-hack-day-sydney/): Sydney, 13 February 2027
 - [ANZDATA 50th Anniversary Datathon](https://grantsandhacks.com/hackathons/anzdata-50th-anniversary-datathon/): Adelaide, 17 February 2027
 - [AI Hack Day (Melbourne)](https://grantsandhacks.com/hackathons/ai-hack-day-melbourne/): Melbourne, 20 February 2027
@@ -47,6 +45,7 @@ Last updated: 2026-11-27
 - [D-Prize 2026–27](https://grantsandhacks.com/hackathons/d-prize-2026-27/): Global, apply online, 14 September 2026
 - [Hangzhou Overseas Talent Innovation & Entrepreneurship Competition 2027](https://grantsandhacks.com/hackathons/hangzhou-overseas-talent-innovation-and-entrepreneurship-competition-2027/): Hangzhou, China, 15 January 2027
 - [DeveloperWeek 2027 Hackathon](https://grantsandhacks.com/hackathons/developerweek-2027-hackathon/): Online + Santa Clara, California, 25 January 2027
+- [Yangpu International Startup Competition, Shanghai (11th)](https://grantsandhacks.com/hackathons/yangpu-international-startup-competition-shanghai-11th/): Yangpu, Shanghai; overseas zone and mainland zone, 1 February 2027
 - [Win in Suzhou Global Startup Competition 2027](https://grantsandhacks.com/hackathons/win-in-suzhou-global-startup-competition-2027/): Suzhou, China; qualifying rounds elsewhere (incl. Hong Kong), 1 March 2027
 - [Shanghai Global Talents Innovation & Entrepreneurship Competition (7th)](https://grantsandhacks.com/hackathons/shanghai-global-talents-innovation-and-entrepreneurship-competition-7th/): Shanghai, China; overseas zones include Oceania, 7 April 2027
 - [ETHGlobal Cannes 2027](https://grantsandhacks.com/hackathons/ethglobal-cannes-2027/): Cannes, France, 14 April 2027
