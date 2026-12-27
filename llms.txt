@@ -2,7 +2,7 @@
 
 > Hackathons, incubator / accelerator intakes and equity-free startup grants, Australia first, plus major global programs. Updated every Monday. Every listing links to its official source; confirm details there before applying.
 
-Last updated: 2026-12-21
+Last updated: 2026-12-28
 
 ## Sections
 - [Startup grants](https://grantsandhacks.com/grants/): amount, eligibility, deadline, official source
@@ -28,6 +28,7 @@ Last updated: 2026-12-21
 - [Shanghai Magnolia Talent Plan · Pujiang Project](https://grantsandhacks.com/grants/shanghai-magnolia-talent-plan-pujiang-project/): RMB 300K per person, RMB 500K per team (no equity)
 
 ## Current hackathons
+- [Terrible Ideas Hackathon (splice festival)](https://grantsandhacks.com/hackathons/terrible-ideas-hackathon-splice-festival/): The Making Centre, UNSW Paddington campus, Sydney, 15 January 2027
 - [MAUI Hack Day (Sydney)](https://grantsandhacks.com/hackathons/maui-hack-day-sydney/): Sydney, 13 February 2027
 - [ANZDATA 50th Anniversary Datathon](https://grantsandhacks.com/hackathons/anzdata-50th-anniversary-datathon/): Adelaide, 17 February 2027
 - [AI Hack Day (Melbourne)](https://grantsandhacks.com/hackathons/ai-hack-day-melbourne/): Melbourne, 20 February 2027
@@ -36,6 +37,7 @@ Last updated: 2026-12-21
 - [Code for Humanity](https://grantsandhacks.com/hackathons/code-for-humanity/): Online, 16 July 2026
 - [Syntax Summit](https://grantsandhacks.com/hackathons/syntax-summit/): Online, 18 July 2026
 - [InnovArt 2027: Art and Technology Hack Day](https://grantsandhacks.com/hackathons/innovart-2027-art-and-technology-hack-day/): Online, 23 August 2026
+- [OPC Super Individual Innovation & Entrepreneurship Competition (Shanghai)](https://grantsandhacks.com/hackathons/opc-super-individual-innovation-and-entrepreneurship-competition-shanghai/): Shanghai, China (Xuhui, Lingang and partners), 4 December 2026
 - [Hangzhou Overseas Talent Innovation & Entrepreneurship Competition 2027](https://grantsandhacks.com/hackathons/hangzhou-overseas-talent-innovation-and-entrepreneurship-competition-2027/): Hangzhou, China, 15 January 2027
 - [DeveloperWeek 2027 Hackathon](https://grantsandhacks.com/hackathons/developerweek-2027-hackathon/): Online + Santa Clara, California, 25 January 2027
 - [Yangpu International Startup Competition, Shanghai (11th)](https://grantsandhacks.com/hackathons/yangpu-international-startup-competition-shanghai-11th/): Yangpu, Shanghai; overseas zone and mainland zone, 1 February 2027
