@@ -22,6 +22,7 @@ Last updated: 2026-12-28
 - [R&D Tax Incentive](https://grantsandhacks.com/grants/r-and-d-tax-incentive/): Loss-making companies get up to 43.5% back in cash
 - [CSIRO Kick-Start](https://grantsandhacks.com/grants/csiro-kick-start/): A$20k–60k of R&D funding (as a CSIRO voucher), matched 1:1 in cash
 - [Industry Growth Program](https://grantsandhacks.com/grants/industry-growth-program/): Early-stage commercialisation A$50k–250k; commercialisation and growth A$100k–5m; covers up to 50% of eligible spending
+- [Boosting Female Founders Initiative](https://grantsandhacks.com/grants/boosting-female-founders-initiative/): A$100k–400k (up to A$480k for priority groups), co-contribution required, no equity
 - [Business Research and Innovation Initiative (BRII)](https://grantsandhacks.com/grants/business-research-and-innovation-initiative-brii/): Up to A$100k feasibility; up to A$1m proof of concept (by invitation)
 - [Shenzhen Returnee Start-up Grant](https://grantsandhacks.com/grants/shenzhen-returnee-start-up-grant/): Three tiers: RMB 300K / 500K / 1M (no equity)
 - [Cartier Women's Initiative (2028 edition)](https://grantsandhacks.com/grants/cartier-women-s-initiative-2028-edition/): US$30K / 60K / 100K per region, equity-free, plus an INSEAD programme
@@ -56,6 +57,7 @@ Last updated: 2026-12-28
 ## Current incubators & accelerators
 - [EnergyLab Climate Solutions Accelerator 2027](https://grantsandhacks.com/accelerators/energylab-climate-solutions-accelerator-2027/): Australia-wide (incl. Pacific)
 - [Sydney Angels](https://grantsandhacks.com/accelerators/sydney-angels/): Sydney
+- [Female Founders Investment Readiness · First Deals: 1–1000 Customers (QLD)](https://grantsandhacks.com/accelerators/female-founders-investment-readiness-first-deals-1-1000-customers-qld/): Queensland (mostly online)
 - [Antler Australia Residency](https://grantsandhacks.com/accelerators/antler-australia-residency/): Sydney / Melbourne / Brisbane
 - [Founder Institute · Australia Spring 2027](https://grantsandhacks.com/accelerators/founder-institute-australia-spring-2027/): Australia-wide
 - [Greenhouse climate tech hub](https://grantsandhacks.com/accelerators/greenhouse-climate-tech-hub/): Sydney
